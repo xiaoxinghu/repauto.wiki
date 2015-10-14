@@ -41,7 +41,7 @@ rails server
 
 ## Import Data
 
-Read [Sync Data](Sync-Data.md) for details. Assuming you have got everything configured properly, run:
+Read [Sync Data](Sync-Data) for details. Assuming you have got everything configured properly, run:
 
 ```bash
 rake data:sync
