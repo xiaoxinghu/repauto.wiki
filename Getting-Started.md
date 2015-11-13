@@ -30,7 +30,7 @@ npm install
 Build the assets
 
 ```bash
-gulp build
+gulp
 ```
 
 Running the server
