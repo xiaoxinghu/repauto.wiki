@@ -16,7 +16,7 @@ npm install -g gulp
 
 ### MongoDB
 
-[MongoDB](https://www.mongodb.org/) is the database used by Repauto. You need to set it up before proceed. Follow the [well documented instructions](https://docs.mongodb.org/manual/tutorial/install-mongodb-on-os-x/).
+[MongoDB][mongodb] is the database used by Repauto. You need to set it up before proceed. Follow the [well documented instructions][mongodb_inst].
 
 ## Setup Repauto
 
@@ -46,3 +46,6 @@ Read [Sync Data](Sync-Data) for details. Assuming you have got everything config
 ```bash
 rake data:sync
 ```
+
+[mongodb]: https://www.mongodb.org/
+[mongodb_inst]: https://docs.mongodb.org/manual/tutorial/install-mongodb-on-os-x/

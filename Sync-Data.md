@@ -1,6 +1,6 @@
 ## Supported Format
 
-[Allure](http://allure.qatools.ru/) is the default format that Repauto consumes. Good thing about it is that they have all kinds of adapters which can transform almost any format into allure format.
+[Allure][allure] is the default format that Repauto consumes. Good thing about it is that they have all kinds of adapters which can transform almost any format into allure format.
 
 ## Folder Structure for Data
 
@@ -71,3 +71,5 @@ The timestamps are UTC time in milliseconds. When the status set to `done`, afte
 ## Keep File
 
 In order to inform syncing process that the test run is still in progress, and there will be more data coming, you need to put a `keep file` under test run folder. In the example above, simply put a file named `in_progress` under test run folder before test run. And delete it afterwards.
+
+[allure]: http://allure.qatools.ru/
